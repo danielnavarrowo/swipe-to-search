@@ -113,7 +113,6 @@ class KeyboardFocusAccessibilityService : AccessibilityService() {
                         isDrawerSessionActive = true
                     }
                 }
-                for (node in foundNodes) node.recycle()
             } else {
                 if (isDrawerSessionActive) {
                     isDrawerSessionActive = false
@@ -121,8 +120,6 @@ class KeyboardFocusAccessibilityService : AccessibilityService() {
             }
         } catch (e: Exception) {
             Log.e(TAG, "Error finding search bar", e)
-        } finally {
-            rootNode.recycle()
         }
     }
 
