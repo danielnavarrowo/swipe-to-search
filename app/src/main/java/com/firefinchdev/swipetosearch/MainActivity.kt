@@ -133,7 +133,6 @@ fun MainScreen(modifier: Modifier = Modifier) {
             }
         } else {
             ListItem(
-                headlineContent = { Text(stringResource(R.string.enable_service), style = MaterialTheme.typography.titleMedium) },
                 trailingContent = {
                     Switch(
                         checked = isServiceActive,
@@ -148,7 +147,12 @@ fun MainScreen(modifier: Modifier = Modifier) {
                         },
                     )
                 },
-            )
+            ) {
+                Text(
+                    stringResource(R.string.enable_service),
+                    style = MaterialTheme.typography.titleMedium
+                )
+            }
         }
     }
 }

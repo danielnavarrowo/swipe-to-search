@@ -12,6 +12,7 @@ kotlin {
 android {
     namespace = "com.firefinchdev.swipetosearch"
     compileSdk = 37
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "com.firefinchdev.swipetosearch"
